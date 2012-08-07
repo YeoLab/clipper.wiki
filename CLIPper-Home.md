@@ -4,7 +4,10 @@ CLIPper is a tool to define peaks in your CLIP-seq dataset.
 
 Installing CLIPper is (should be) easy! Using git, you can clone the most recent version of this repository to a writable location on your system.
 
-    
+
+    git clone git://github.com/YeoLab/clipper.git
+    cd clipper
+    python setup.py install
 
 
 Before you use CLIPper, you'll have to generate mapped reads. This can be accomplished many ways, but we recommend using an aligner which is tolerant of spliced reads, in the future we will include options to detect mRNA-bound vs pre-mRNA-bound transcripts. We prefer to use GSNAP for this, but you may use other algorithms; however, note that all testing is done with GSNAP-derived mapped reads.
@@ -30,7 +33,6 @@ if you decide you want to remove reads with redundant start/stop positions (If y
 Then index your bam alignment:
 
     samtools index CLIP-seq_reads.srt.bam
-
 
 
 
