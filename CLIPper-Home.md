@@ -8,7 +8,11 @@ Installing CLIPper is (should be) easy! Using git, you can clone the most recent
     git clone git://github.com/YeoLab/clipper.git
     cd clipper
     python setup.py install
+    #check whether clipper is actually installed
+    cd ..
+    clipper -h
 
+The last step should produce a help message describing CLIPper and its parameters.
 
 Before you use CLIPper, you'll have to generate mapped reads. This can be accomplished many ways, but we recommend using an aligner which is tolerant of spliced reads, in the future we will include options to detect mRNA-bound vs pre-mRNA-bound transcripts. We prefer to use GSNAP for this, but you may use other algorithms; however, note that all testing is done with GSNAP-derived mapped reads.
 
@@ -34,6 +38,8 @@ Then index your bam alignment:
 
     samtools index CLIP-seq_reads.srt.bam
 
+
+Running CLIPper requires 
 
 
 
