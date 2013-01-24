@@ -41,6 +41,12 @@ In its simplest incarnation, CLIPper can be called like this:
 
     clipper -bam CLIP-seq_reads.srt.bam -s hg19
 
+Where -s is the species.  The Yeo lab uses a special gene definition file internally (details available upon request).  However in the case you are not using a model organism (currently only hg19 and mm9) one can use a bed12 file to specify gene definitions.  To use this instead of the custom gene definition file use the argument: 
+
+--bedFile <bed file>
+
+Where the bed file is in a bed12 format, and contains all exon and intron information. (can be downloaded from the UCSC genome browser by downloading any of the gene and gene prediction tracks in the bed format.
+
 However, like all great software packages, it can be more complicated than that!
 
 CLIPper is _not_ a ChIP-seq peak-finder. As opposed to ChIP-seq peak-finding methods, there a few caveats that one must take into consideration when defining peaks. First, since we are not dealing with DNA, we're dealing with RNA, we must significance thresholds must be defined on a gene-by-gene basis. That is to say that we can't use a genome-wide cutoff for significance as is done for ChIP-seq because of differences in gene expression of targets. To account for this effect, we define all of our peaks' significance based on the number of reads within a peak, relative to the number of other reads on a gene and the length of that gene. To further complicate matters, we're not certain whether the CLIP-seq reads are from a pre-mRNA or a mature mRNA. Some RNA-binding proteins (RBPs) bind before an RNA is processed, others after, and the likelihood that a peak is significant changes with respect to the biology of that RBP. We have provided a pre-complied list of "effective" gene-lengths for human and mouse mRNA and pre-mRNAs from ensembl, subtracting out the length of repetitive genomic elements in the span of the gene. If you suspect your RBP is binding pre-mRNAs, please specify
