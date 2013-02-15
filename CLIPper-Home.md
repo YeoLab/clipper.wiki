@@ -87,4 +87,6 @@ option, which re-defines the poisson cutoff and FDR in each "section" (within <-
 
 We hope your experience with CLIPper is a productive one. If you have any comments, questions or concerns please do not hesitate to contact us. There are more options which should be self-explanatory but documentation of these options will nonetheless be written here eventually.
 
+Clipper outputs a modified bedfile each column is described here:  
+chrom genomic_start, genomic_stop, gene_name, min_pval, strand, thick_start, thick_stop, peak_number (counts number of peaks called per gene 1...n), number_reads_in_peak, size
 
