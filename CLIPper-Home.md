@@ -39,7 +39,7 @@ Then index your bam alignment:
 
 In its simplest incarnation, CLIPper can be called like this:
 
-    clipper -bam CLIP-seq_reads.srt.bam -s hg19
+    clipper -b CLIP-seq_reads.srt.bam -s hg19
 
 Where -s is the species.  The Yeo lab uses a special gene definition file internally (details available upon request).  However in the case you are not using a model organism (currently only hg19 and mm9) one can use a bed12 file to specify gene definitions.  To use this instead of the custom gene definition file use the argument: 
 
