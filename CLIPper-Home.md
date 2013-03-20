@@ -85,8 +85,6 @@ Another feature which is semi-experimental, is the
 
 option, which re-defines the poisson cutoff and FDR in each "section" (within <--margin> nucleotides) defined above. In this implementation, we reasoned that some significant peaks are over-shadowed and therefore their significance is discounted when there are many reads aligned in a far-away part of a gene. This method uses a window of 1 kB in each direction of a putative peak to define FDR and poisson significance and serves to pick up peaks which would be otherwise missed with genome-wide or gene-wide thresholds. Approach this option with caution, but please do approach it. In our experience it improves sensitivity.
 
-We hope your experience with CLIPper is a productive one. If you have any comments, questions or concerns please do not hesitate to contact us. There are more options which should be self-explanatory but documentation of these options will nonetheless be written here eventually.
-
 Clipper outputs a bed8 file:  
 
 chromosome, genomic_start, genomic_stop, cluster_name, min_pval, strand, thick_start, thick_stop
@@ -94,4 +92,9 @@ chromosome, genomic_start, genomic_stop, cluster_name, min_pval, strand, thick_s
 cluster_name contains the gene name, the number of reads in the cluster and a counter to give the cluster a unique identifier.
 
 The genomic start and genomic start are the positions above the FDR cutoff that we used to call the peak. Any reads with their "middle" in this region are counted towards the cluster's read count. Thick start and thick stop specify the apex of the fitted curve in the peak.
+
+
+
+We hope your experience with CLIPper is a productive one. If you have any comments, questions or concerns please do not hesitate to contact us. There are more options which should be self-explanatory but documentation of these options will nonetheless be written here eventually.
+
 
