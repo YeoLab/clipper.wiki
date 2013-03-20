@@ -87,6 +87,11 @@ option, which re-defines the poisson cutoff and FDR in each "section" (within <-
 
 We hope your experience with CLIPper is a productive one. If you have any comments, questions or concerns please do not hesitate to contact us. There are more options which should be self-explanatory but documentation of these options will nonetheless be written here eventually.
 
-Clipper outputs a modified bedfile each column is described here:  
-chrom genomic_start, genomic_stop, gene_name, min_pval, strand, thick_start, thick_stop, peak_number (counts number of peaks called per gene 1...n), number_reads_in_peak, size
+Clipper outputs a bed8 file:  
+
+chromosome, genomic_start, genomic_stop, cluster_name, min_pval, strand, thick_start, thick_stop
+
+cluster_name contains the gene name, the number of reads in the cluster and a counter to give the cluster a unique identifier.
+
+The genomic start and genomic start are the positions above the FDR cutoff that we used to call the peak. Any reads with their "middle" in this region are counted towards the cluster's read count. Thick start and thick stop specify the apex of the fitted curve in the peak.
 
