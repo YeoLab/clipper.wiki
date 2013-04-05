@@ -5,6 +5,7 @@ CLIPper is a tool to define peaks in your CLIP-seq dataset. CLIPper was develope
 For up to date information on clipper please join our announcement and discussion google groups
 
 https://groups.google.com/forum/?fromgroups#!forum/clipper-discuss
+
 https://groups.google.com/forum/?fromgroups#!forum/clipper-announce
 
 Installing CLIPper is (should be) easy! Using git, you can clone the most recent version of this repository to a writable location on your system.
