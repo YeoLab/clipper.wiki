@@ -60,7 +60,7 @@ CLIPper is _not_ a ChIP-seq peak-finder. As opposed to ChIP-seq peak-finding met
 
 as an option when you run CLIPper and it will use pre-mRNA lengths, instead of the default mRNA lengths.
 
-CLIPper combines features from many CLIP peak-finding algorithms. To reduce false-positives, we employ a three-pass filter on our peaks. First for each gene we calculate the false-discovery rate threshold (FDR), which is the "height" of reads mapped at a single genomic position that is likely to be noise, determined by randomly scattering the same number of faux reads as real reads across a faux transcript that is the same effective length as the real transcript. Details of this method can be found [here](http://yeolab.ucsd.edu/yeolab/Papers_files/Yeo_RNA%20code%20for%20the%20FOX2%20splicing%20.pdf).
+CLIPper combines features from many CLIP peak-finding algorithms. To reduce false-positives, we employ a three-pass filter on our peaks. First for each gene we calculate the false-discovery rate threshold (FDR), which is the "height" of reads mapped at a single genomic position that is likely to be noise, determined by randomly scattering the same number of faux reads as real reads across a faux transcript that is the same effective length as the real transcript. Details of this method can be found [here](https://www.ncbi.nlm.nih.gov/pubmed/19136955).
 If you would like to manipulate the FDR, you may do so with this parameter:
     
     --FDR <float>
@@ -73,7 +73,7 @@ Next, we remove peaks which have fewer reads than would be significant under a p
 
     --poisson-cutoff < (float ≤ 1) >
 
-An example of peak-finding using only poisson from our lab is found [here](http://yeolab.ucsd.edu/yeolab/Papers_files/nsmb.1745.pdf). If you'd like to ignore the poisson cutoff, set it to 1. We use this same parameter to determine whether each peak is significant relative to all other reads on and the length of the entire transcriptome. You may disable the transcriptome-wide cutoff with:
+An example of peak-finding using only poisson from our lab is found [here](https://www.ncbi.nlm.nih.gov/pubmed/24213538). If you'd like to ignore the poisson cutoff, set it to 1. We use this same parameter to determine whether each peak is significant relative to all other reads on and the length of the entire transcriptome. You may disable the transcriptome-wide cutoff with:
 
     --disable_global_cutoff
 
