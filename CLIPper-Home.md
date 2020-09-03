@@ -1,26 +1,16 @@
-Welcome to the clipper wiki!
+Welcome to theCLIPper wiki!
 
 CLIPper is a tool to define peaks in your CLIP-seq dataset. CLIPper was developed in the [Yeo Lab](http://yeolab.ucsd.edu) at the University of California, San Diego.
 
-For up to date information on clipper please join our announcement and discussion google groups
+Any questions please open an issue on github. Or contact Charlene hsher@ucsd.edu. The original google group is no longer active.
 
-https://groups.google.com/forum/?fromgroups#!forum/clipper-discuss
+# Pre-processing
 
-https://groups.google.com/forum/?fromgroups#!forum/clipper-announce
+Before you use CLIPper, you'll have to generate **mapped reads**. This can be accomplished many ways, but we recommend using an aligner which is tolerant of spliced reads. 
 
-Installing CLIPper is (should be) easy! Using git, you can clone the most recent version of this repository to a writable location on your system.
+For standard ENCORE pre-processing, please visit [eclip repo](https://github.com/YeoLab/eclip)
 
-
-    git clone git://github.com/YeoLab/clipper.git
-    cd clipper
-    python setup.py install
-    #check whether clipper is actually installed
-    cd ..
-    clipper -h
-
-The last step should produce a help message describing CLIPper and its parameters.
-
-Before you use CLIPper, you'll have to generate mapped reads. This can be accomplished many ways, but we recommend using an aligner which is tolerant of spliced reads, in the future we will include options to detect mRNA-bound vs pre-mRNA-bound transcripts. We prefer to use [GSNAP](http://research-pub.gene.com/gmap/) for this, but you may use other algorithms; however, note that all testing is done with GSNAP-derived mapped reads.
+In the future we will include options to detect mRNA-bound vs pre-mRNA-bound transcripts. We prefer to use [GSNAP](http://research-pub.gene.com/gmap/) for this, but you may use other algorithms; however, note that all testing is done with GSNAP-derived mapped reads.
 
 An example mapping procedure using gsnap could be this:
 
@@ -41,6 +31,8 @@ Do not use samtools rmdup. Bad things happen.
 Then index your bam alignment:
 
     samtools index CLIP-seq_reads.srt.bam
+
+# Usage
 
 In its simplest incarnation, CLIPper can be called like this:
 
