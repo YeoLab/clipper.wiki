@@ -36,3 +36,5 @@ This file is a gff-formatted file modified to provide an ID, mRNA length (length
 `chrX    AS_STRUCTURE    gene    41333284        41364472        .       +       .       gene_id=ENSG00000215301.10;mrna_length=15892;premrna_length=31189`
 
 Once these files are in their respective directories, **re-install Clipper** and the new species should be available to use.
+
+Use (clipperhelper)[https://github.com/kopardev/clipperhelper] to create required files.
