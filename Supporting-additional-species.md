@@ -37,4 +37,4 @@ This file is a gff-formatted file modified to provide an ID, mRNA length (length
 
 Once these files are in their respective directories, **re-install Clipper** and the new species should be available to use.
 
-Use (clipperhelper)[https://github.com/kopardev/clipperhelper] to create required files.
+You may use [clipperhelper](https://github.com/kopardev/clipperhelper) to create required files.
