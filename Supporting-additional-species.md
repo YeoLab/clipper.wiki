@@ -36,3 +36,13 @@ This file is a gff-formatted file modified to provide an ID, mRNA length (length
 `chrX    AS_STRUCTURE    gene    41333284        41364472        .       +       .       gene_id=ENSG00000215301.10;mrna_length=15892;premrna_length=31189`
 
 Once these files are in their respective directories, **re-install Clipper** and the new species should be available to use.
+
+# Useful tools:
+
+This helpful tool has been kindly developed by Vishal Koparde (https://github.com/kopardev) to autogenerate Clipper reference data:
+
+https://github.com/kopardev/clipperhelper
+
+Alternatively, the ```create_region_bedfiles``` script has been developed to perform GTF -> BED/AS.STRUCTURE transformation, which may be used as references for Clipper:
+
+https://github.com/byee4/annotator
