@@ -1,4 +1,4 @@
-Welcome to theCLIPper wiki!
+Welcome to theCLIPper wiki! :)
 
 CLIPper is a tool to define peaks in your CLIP-seq dataset. CLIPper was developed in the [Yeo Lab](http://yeolab.ucsd.edu) at the University of California, San Diego.
 
